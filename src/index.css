@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Tus estilos personalizados */
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  /* ... resto de tus estilos ... */
+}
